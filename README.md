@@ -255,6 +255,7 @@ This list includes the [150 survey references](docs/references.md) and 134 addit
 
 #### Traffic and Mobility
 
+- [2026/12] A hybrid framework fusing large language models and kinematic trajectory model for physically plausible lane change trajectory prediction. [[paper](https://doi.org/10.1016/j.trc.2026.106215)]
 - [2026/10] HiFTLLM-Rail: A Hierarchical Fine-Tuned LLM for Spatio-Temporal Forecasting in Urban Railway Transit Systems. [[paper](https://ieeexplore.ieee.org/document/11640895/)]
 - [2026/09] ChatSUMO Agent: An LLM-Based Agent for Conversational Traffic Simulation in SUMO. [[paper](https://doi.org/10.1016/j.trc.2026.105759)] [[reference](docs/references.md#ref-106)]
 - [2026/08] IMDM-PC: Incremental Multi-Scale Decomposition--Mixing with Physics Consistency for LLM-based ADS-B trajectory anomaly detection. [[paper](https://doi.org/10.1016/j.comnet.2026.112476)] [[reference](docs/references.md#ref-115)]
